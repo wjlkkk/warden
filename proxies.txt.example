@@ -1,0 +1,22 @@
+# 代理配置文件示例 - proxies.txt
+# 支持多种格式，每行一个代理
+# 以 # 开头的行为注释，会被忽略
+
+# 格式1: 代理名称|代理URL
+代理1|http://127.0.0.1:8080
+代理2|socks5://127.0.0.1:1080
+
+# 格式2: 代理名称:代理URL
+代理3:http://username:password@proxy.example.com:8080
+代理4:socks5://127.0.0.1:1080
+
+# 格式3: 仅代理URL (自动生成代理名称)
+http://127.0.0.1:8080
+socks5://127.0.0.1:1080
+http://username:password@proxy.example.com:8080
+
+# 支持的代理类型:
+# - HTTP代理: http://ip:port
+# - HTTPS代理: https://ip:port  
+# - SOCKS5代理: socks5://ip:port
+# - 带认证的代理: http://username:password@ip:port
